@@ -48,7 +48,6 @@ nav ul {
   list-style: none;
 }
 
-/* Hero section homepage */
 /* Homepage hero section */
 .hero {
   min-height: 65vh;
@@ -57,6 +56,10 @@ nav ul {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
+
+  background:
+    linear-gradient(rgba(16, 18, 16, 0.55), rgba(16, 18, 16, 0.65)),
+    url("images/hero-landscape.jpg") center/cover no-repeat;
 }
 
 .hero h1 {
@@ -110,7 +113,7 @@ nav ul {
 
 .gallery-grid img {
   width: 100%;
-  height: 350px;
+  height: 450px;
   object-fit: cover;
   display: block;
 }
