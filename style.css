@@ -47,3 +47,79 @@ nav ul {
   gap: 32px;
   list-style: none;
 }
+
+.photography {
+  padding: 80px 6%;
+}
+
+.photography h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 16px;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 600px;
+  line-height: 1.7;
+  margin-bottom: 60px;
+}
+
+.photography h2 {
+  font-size: 2rem;
+  margin-bottom: 28px;
+}
+
+.photography-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.photo-card {
+  background: var(--surface);
+  padding: 32px;
+  border: 1px solid rgba(163, 167, 139, 0.15);
+}
+
+.photo-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+}
+
+.photo-card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.photo-card .price {
+  color: var(--accent);
+  margin-top: 24px;
+  font-weight: 600;
+}
+
+footer {
+  padding: 24px 6%;
+  color: var(--muted);
+  border-top: 1px solid var(--surface);
+}
+
+@media (max-width: 800px) {
+  .photography-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .photography-grid {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav ul {
+    gap: 16px;
+  }
+}
