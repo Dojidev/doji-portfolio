@@ -48,6 +48,44 @@ nav ul {
   list-style: none;
 }
 
+/* Hero section homepage */
+/* Homepage hero section */
+.hero {
+  min-height: 65vh;
+  padding: 100px 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  max-width: 850px;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 550px;
+  margin-bottom: 32px;
+}
+
+.hero .button {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 14px 28px;
+  font-weight: 600;
+  transition: opacity 0.2s ease;
+}
+
+.hero .button:hover {
+  opacity: 0.8;
+}
+
 /* Gallery section homepage */
 .gallery {
   padding: 80px 6%;
@@ -75,16 +113,6 @@ nav ul {
   height: 350px;
   object-fit: cover;
   display: block;
-}
-
-@media (max-width: 600px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery-grid img {
-    height: 280px;
-  }
 }
 
 /* Photography Page */
@@ -150,6 +178,16 @@ footer {
   }
 }
 
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    height: 280px;
+  }
+}
+
 @media (max-width: 550px) {
   .photography-grid {
     grid-template-columns: 1fr;
@@ -162,5 +200,18 @@ footer {
 
   nav ul {
     gap: 16px;
+  }
+
+  .hero {
+    min-height: 55vh;
+    padding: 70px 6%;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
   }
 }
