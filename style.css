@@ -118,6 +118,58 @@ nav ul {
   display: block;
 }
 
+/* Homepage testimonials */
+.testimonials {
+  padding: 100px 6%;
+  background: var(--surface);
+}
+
+.testimonials-heading {
+  max-width: 650px;
+  margin-bottom: 50px;
+}
+
+.testimonials-heading .eyebrow {
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.testimonials-heading h2 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin-bottom: 16px;
+}
+
+.testimonials-heading > p:last-child {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+}
+
+.testimonial-quote {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.testimonial-author {
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
 /* Photography Page */
 
 .photography {
@@ -267,6 +319,9 @@ footer {
 @media (max-width: 800px) {
   .photography-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 700px) {
